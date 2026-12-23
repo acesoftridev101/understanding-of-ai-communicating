@@ -126,7 +126,7 @@ Result	Interpretation
 -1.0	Opposite directions
 Your system can use this to compare numerical representations.
 
-However, because your vectors aren't trained on language, high similarity doesn't necessarily mean similar meanings.
+However, because my vectors aren't trained on language, high similarity doesn't necessarily mean similar meanings.
 6. ASCII encoding
 def ascii_encode(self, text):
     return [ord(char) for char in text]
