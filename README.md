@@ -1,5 +1,39 @@
 # understanding-of-ai-communicating
-This is a repository of how ais communicate. with python file to do the math and operations for you. heres the explanation. Neuralese: How the encoder works
+This is a repository of how ais communicate. with python file to do the math and operations for you. heres the explanation. Neuralese: How the decoder works                                                                1. Takes numerical input
+It accepts a comma-separated sequence of decimal numbers.
+
+For example:
+104, 101, 108, 108, 111
+
+
+2. Converts numbers into ASCII characters
+It uses:
+chr(n)
+
+
+This converts each integer into its corresponding Unicode character (including standard ASCII characters).
+
+The example becomes:
+hello
+
+
+3. Checks for another layer
+This is the interesting part!
+
+After decoding, it checks whether the resulting text is another comma-separated sequence of integers.
+
+For example:
+ASCII numbers → another sequence of numbers → readable text
+
+
+It repeats this process up to 10 layers by default.
+4. Stops when it cannot decode further
+If the decoded result isn't another valid comma-separated integer sequence, it stops and returns the text.
+My understanding of Neuralese
+Recursive encoding
+My system works like a series of nested messages. Each layer can contain another encoded message, allowing multiple layers of ASCII encoding.  
+
+-Encoder-
 1. Importing the libraries
 import math
 import hashlib
