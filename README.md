@@ -249,3 +249,9 @@ Compare vectors	Yes
 Learn word meanings	No
 Understand context no
 Generate intelligent responses	No
+
+My SHA-256 token IDs are deterministic hash identifiers, not conventional language-model token IDs.
+
+Also, ord() produces Unicode code points, not strictly ASCII values for every possible character. For ordinary ASCII text, the values are identical. An ai like ChatGPT would get this though.
+
+This is my research of how AI bots chat.
